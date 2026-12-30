@@ -6,6 +6,8 @@ tamago60 is a hotswap, semi-split, low profile, ortholinear keyboard with a joys
 
 ![pcb render](images/tamago60_render.png)
 
+ECAD Forge · [Main schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Feggsworks%2Ftamago60%2Fblob%2Fmain%2Ftamago60%2Ftamago60.kicad_sch&view=schematic) · [Switch matrix schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Feggsworks%2Ftamago60%2Fblob%2Fmain%2Ftamago60%2Ftamago60_matrix.kicad_sch&view=schematic) · [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Feggsworks%2Ftamago60%2Fblob%2Fmain%2Ftamago60%2Ftamago60.kicad_pcb&view=pcb)
+
 ## PCBWay
 
 PCB prototyping for the tamago60 was kindly sponsored by [PCBWay](https://www.pcbway.com/). If you choose to build your own
