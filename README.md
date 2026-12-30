@@ -6,6 +6,8 @@ tamago60 is a hotswap, semi-split, low profile, ortholinear keyboard with a joys
 
 ![pcb render](images/tamago60_render.png)
 
+ECAD Forge · [Main schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Feggsworks%2Ftamago60%2Fblob%2Fmain%2Ftamago60%2Ftamago60.kicad_sch&view=schematic) · [Switch matrix schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Feggsworks%2Ftamago60%2Fblob%2Fmain%2Ftamago60%2Ftamago60_matrix.kicad_sch&view=schematic) · [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Feggsworks%2Ftamago60%2Fblob%2Fmain%2Ftamago60%2Ftamago60.kicad_pcb&view=pcb)
+
 ## PCBWay
 
 PCB prototyping for the tamago60 was kindly sponsored by [PCBWay](https://www.pcbway.com/). If you choose to build your own
@@ -71,9 +73,6 @@ If you choose not to install the two resistors, you can simply bridge the pads i
 
 Select two pads to bridge on the jumper near the joystick to choose whether the press action should be
 a left or right click (it shares a position in the matrix with one of the keyswitches below it).
-
-On the back of the [PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Feggsworks%2Ftamago60%2Fblob%2Fmain%2Ftamago60%2Ftamago60.kicad_pcb&view=pcb), bridge the center pad of JP1 to the pad marked `L` (2–3) to share the joystick press with SW506 (`Row5`), or to `R` (1–2) for SW507 (`Row10`).
-Both keys use `Col6` in the [switch matrix](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Feggsworks%2Ftamago60%2Fblob%2Fmain%2Ftamago60%2Ftamago60_matrix.kicad_sch&view=schematic).
 
 Use your preferred heating method to reflow, then move on to the THT components on the front of the board:
 
